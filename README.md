@@ -19,3 +19,4 @@ https://discord.com/invite/Ks5MhUhqfB
 * [Spanish](./README.es.md)
 * [Turkish](./README.tr.md)
 * [中文](./README.zh.md)
+* [Nederlands](./README.nl.md)
